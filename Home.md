@@ -6,8 +6,8 @@
 * 본인
 
 ## 스크린샷
-![](http://www.inter6.com/_media/mail:smtp:smtp-sender_v0.3.1.png)
+![](http://www.inter6.com/lib/exe/fetch.php?media=mail:smtp:smtp-sender_v1.1.0.png)
 
 ## 사용할려면
-* Java 6 이상
+* Java 7 이상
 * 빌드에 Maven이 필요
